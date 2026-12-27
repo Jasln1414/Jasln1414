@@ -74,9 +74,6 @@ The clones are for learning only and have no connection to the original companie
 **Full Stack Developer (internship), TechFifo Innovations** · Jan 2025 to May 2025 · Remote
 - Built and maintained full stack web applications with Django REST Framework and React, including the WorkNest job portal
 
-**Freelance Full Stack Developer** · Mar 2024 to present
-- Design and build web applications, and work directly with clients
-
 **Education** · BCA at Manipal University Jaipur (in progress)
 
 **Certificate** · Foundation of Agentic AI and LLM Architecture Training, Simplilearn (Dec 2026)
