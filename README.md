@@ -4,7 +4,7 @@
 
 I build complete web applications: database, REST API, React interface, live chat and payments.
 
-[![LinkedIn](images/linkedin.svg)](https://www.linkedin.com/in/jaseela-noushad-161a332b4/)
+[![LinkedIn](images/linkedin.svg)](https://www.linkedin.com/in/jaseelanoushad/)
 [![Email](images/email.svg)](mailto:Jaseela1414@gmail.com)
 [![LeetCode](images/leetcode.svg)](https://leetcode.com/jaseela1414/)
 
@@ -71,15 +71,15 @@ The clones are for learning only and have no connection to the original companie
 
 ## Experience
 
-**Full Stack Developer, TechFifo Innovations** · Feb 2024 to Apr 2026
-- Built React interfaces and Django REST APIs, with secure login and roles
-- Developed live chat and notifications with WebSockets, Django Channels and Redis
-- Designed PostgreSQL databases, and order, return and refund workflows
+**Full Stack Developer (internship), TechFifo Innovations** · Jan 2025 to May 2025 · Remote
+- Built and maintained full stack web applications with Django REST Framework and React, including the WorkNest job portal
 
 **Freelance Full Stack Developer** · Mar 2024 to present
 - Design and build web applications, and work directly with clients
 
 **Education** · BCA at Manipal University Jaipur (in progress)
+
+**Certificate** · Foundation of Agentic AI and LLM Architecture Training, Simplilearn (Dec 2026)
 
 **Learning now** · Data structures and algorithms, system design, and deployment
 
